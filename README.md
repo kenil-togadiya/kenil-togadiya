@@ -85,7 +85,7 @@ philosophy: >
 
 <td width="40%" align="center" valign="middle">
 
-<img src="YOUR_EXISTING_IMAGE_PATH" width="300" alt="Kenil Developer Image" />
+<img src="https://github.com/kenil-togadiya/kenil-togadiya/blob/main/developer-setup.gif" width="300" alt="Kenil Developer Image" />
 
 </td>
   </tr>
