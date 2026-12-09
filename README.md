@@ -1,9 +1,9 @@
 <!-- =========================================================
-     1. HERO BANNER (Purple-Cyan Egg Blob Style)
+     1. HERO BANNER (Same Egg Blob Pattern + Dark Navy-Teal Color)
      ========================================================= -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=egg&color=0:7B61FF,100:00D4FF&height=260&section=header&text=Kenil%20Togadiya&fontSize=48&fontColor=ffffff&fontAlignY=44&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Open-Source%20Enthusiast&descSize=16&descAlignY=66&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=egg&color=0:0B151E,50:1C3847,100:0E1D27&height=260&section=header&text=Kenil%20Togadiya&fontSize=48&fontColor=ffffff&fontAlignY=44&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Open-Source%20Enthusiast&descSize=16&descAlignY=66&animation=fadeIn"
     alt="Kenil Togadiya Banner"
   />
 </p>
@@ -78,14 +78,3 @@ philosophy: >
   Learn with curiosity.
   Build with purpose.
   Improve with consistency.
-```
-
-</td>
-
-<td width="40%" align="center" valign="middle">
-
-<img src="https://github.com/kenil-togadiya/kenil-togadiya/blob/main/developer-setup.gif" width="300" alt="Kenil Developer Image" />
-
-</td>
-  </tr>
-</table>
