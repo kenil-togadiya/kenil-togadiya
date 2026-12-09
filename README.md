@@ -55,7 +55,7 @@
 <h2 align="center">💻 About Me 💻</h2>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B61FF,100:00D4FF&height=3" width="100%" alt="divider" />
+  <img src="https://github.com/kenil-togadiya/kenil-togadiya/blob/main/developer-setup.gif?type=rect&color=0:7B61FF,100:00D4FF&height=3" width="100%" alt="divider" />
 </p>
 
 <table>
