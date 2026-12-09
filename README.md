@@ -50,11 +50,11 @@
 <br />
 
 <!-- =========================================================
-     5. ABOUT ME / WHO AM I? (Short, High-Impact + Live GIF)
+     5. ABOUT ME / WHO AM I? (New Custom Image + Impact Copy)
      ========================================================= -->
 <h2 align="center">👨‍💻 Who Am I?</h2>
 
-<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Developer coding animation" />
+<img align="right" width="380" src="./developer-setup.jpg" alt="Kenil Togadiya coding setup" />
 
 I’m **Kenil Togadiya**, a **Software Engineer** driven by curiosity, logic, and real-world impact.
 
