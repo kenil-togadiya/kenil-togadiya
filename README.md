@@ -54,7 +54,7 @@
      ========================================================= -->
 <h2 align="center">👨‍💻 Who Am I?</h2>
 
-<img align="right" width="380" src="./developer-setup.jpg" alt="Kenil Togadiya coding setup" />
+<img align="right" width="380" src="developer-setup.jpg" alt="Kenil Togadiya coding setup" />
 
 I’m **Kenil Togadiya**, a **Software Engineer** driven by curiosity, logic, and real-world impact.
 
