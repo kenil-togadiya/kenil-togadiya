@@ -49,7 +49,6 @@
 
 <br />
 
-     5. ABOUT ME (Profile Card + Small Right-Side Live GIF)
 
 <h2 align="center">💻 About Me 💻</h2>
 
