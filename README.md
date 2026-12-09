@@ -25,16 +25,15 @@
 <br />
 
 <!-- =========================================================
-     3. ROW 1 — PROFILE VIEWS, FOLLOWERS & STARS
+     3. ROW 1 — PROFILE VIEWS & STARS
      ========================================================= -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=8A5CF6&style=for-the-badge" alt="Profile Views" />
-
   <img src="https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?affiliations=OWNER&label=STARS&style=for-the-badge&color=06B6D4&labelColor=0F172A&logo=github&logoColor=white" alt="Stars" />
 </p>
 
 <!-- =========================================================
-     4. ROW 2 — GMAIL, LINKEDIN, X, INSTAGRAM, LEETCODE, GITHUB
+     4. ROW 2 — GMAIL, LINKEDIN, GITHUB
      ========================================================= -->
 <p align="center">
   <a href="mailto:YOUR_EMAIL@gmail.com">
@@ -51,36 +50,35 @@
 <br />
 
 <!-- =========================================================
-     5. ABOUT ME SECTION (Side-by-Side Cards)
+     5. ABOUT ME / WHO AM I? (Matches Your Screenshot Layout)
      ========================================================= -->
-<h2 align="center">About Me</h2>
+## 👨‍💻 Who Am I?
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+<img align="right" width="380" src="./assets/developer.jpg" alt="Kenil Togadiya coding setup" />
 
-### 👨‍💻 Who I Am
+Hello! I’m **Kenil Togadiya**, an aspiring **Software Engineer** passionate about technology, software development, and problem-solving.
 
-Hello! I’m **Kenil Togadiya**, an aspiring Software Engineer passionate about technology and problem-solving.
+I enjoy understanding how things work, solving challenging problems, and turning ideas into working, real-world software.
 
-- 🚀 Developing practical projects to gain hands-on experience and solve real-world problems.
-- 🤝 Interested in collaboration, open-source contributions, and learning from the developer community.
+### 🚀 Currently Focused On
 
-</td>
-    <td width="50%" valign="top">
+- 🧠 Data Structures & Algorithms
+- 💻 Problem Solving
+- 🗄️ SQL & Database Management
+- ⚛️ React
+- 🌐 Web Development
+- 🚀 Building Practical Real-World Projects
+- 🤝 Open-Source Contributions & Collaboration
 
-### 💡 My Engineering Mindset
+<br clear="both" />
 
-I believe that great engineering is not just about writing code; it’s about understanding problems, thinking logically, and continuously improving.
+### 🎯 Long-Term Goal
 
-> **My Philosophy:** *Learn with curiosity. Build with purpose. Improve with consistency.* 🚀
+Become a strong **Software Engineer** with solid problem-solving skills and the ability to build useful, scalable applications—believing that great engineering is about understanding problems, thinking logically, and continuously improving.
 
-</td>
-  </tr>
-</table>
+> *"Learn with curiosity. Build with purpose. Improve with consistency."* 🚀
 
 <br />
-
 
 <!-- =========================================================
      7. FEATURED PROJECTS (Impact-Driven for Hiring Teams)
