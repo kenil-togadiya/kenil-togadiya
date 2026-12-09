@@ -49,33 +49,31 @@
 
 <br />
 
-<!-- =========================================================
      5. ABOUT ME (Profile Card + Small Right-Side Live GIF)
+
+<h2 align="center">💻 About Me 💻</h2>
 
 <table>
   <tr>
-    <!-- LEFT SIDE: PROFILE CARD -->
     <td width="60%" valign="top">
 
 ### 👨‍💻 Profile Card
 
 ```yaml
 name: Kenil Togadiya
-github: kenil-togadiya
 role: Aspiring Software Engineer
 status: Open to Hire & Collaborate
 
 primary_focus:
   - Software Development
   - Problem Solving & Logic
-  - Data Structures & Algorithms
   - Practical Real-World Projects
 
 mindset:
   - Understand Problems Deeply
-  - Write Clean & Efficient Code
-  - Build Scalable Solutions
-  - Continuous Learning
+  - Clean & Scalable Solutions
+  - Open-Source Collaboration
+  - Continuous Improvement
 
 philosophy: >
   Learn with curiosity.
@@ -83,17 +81,12 @@ philosophy: >
   Improve with consistency.
 ```
 
-    </td>
+</td>
 
-    <!-- RIGHT SIDE: DEVELOPER IMAGE -->
-    <td width="40%" align="center" valign="middle">
+<td width="40%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="300" alt="Developer Coding Animation" />
+<img src="YOUR_EXISTING_IMAGE_PATH" width="300" alt="Kenil Developer Image" />
 
-### 🚀 Code • Create • Innovate
-
-**Turning Ideas Into Reality**
-
-    </td>
+</td>
   </tr>
 </table>
