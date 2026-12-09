@@ -62,7 +62,7 @@
 ```yaml
 name: Kenil Togadiya
 role: Aspiring Software Engineer
-status: Open to Hire & Collaborate
+location: Rajkot, Gujarat, India 🇮🇳
 
 primary_focus:
   - Software Development
