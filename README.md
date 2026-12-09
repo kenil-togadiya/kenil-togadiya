@@ -50,26 +50,26 @@
 <br />
 
 <!-- =========================================================
-     5. ABOUT ME / WHO AM I? (Centered Heading + Original Voice)
+     5. ABOUT ME / WHO AM I? (Short, High-Impact + Live GIF)
      ========================================================= -->
 <h2 align="center">👨‍💻 Who Am I?</h2>
 
-<img align="right" width="380" src="./assets/developer.jpg" alt="Kenil Togadiya working at dual-monitor setup" />
+<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Developer coding animation" />
 
-I’m **Kenil Togadiya**, an aspiring **Software Engineer** driven by curiosity, clean logic, and building solutions that matter.
+I’m **Kenil Togadiya**, a **Software Engineer** driven by curiosity, logic, and real-world impact.
 
-Rather than stopping at syntax, I dig into **how software works under the hood**—taking tough technical challenges and shaping them into practical, reliable applications.
+I don’t just write syntax—I understand how systems work and turn ideas into clean, scalable software.
 
-- 🚀 **Hands-On Builder:** Designing and shipping practical projects that solve real-world problems—not just textbook exercises.
-- 🤝 **Community-Minded:** Always looking to collaborate with fellow developers, contribute to open source, and sharpen my craft through shared engineering knowledge.
+- 🚀 **Builder:** Shipping practical projects that solve real problems.
+- 🤝 **Collaborator:** Active in open source, code reviews, and team engineering.
 
 <br clear="both" />
 
-### 💡 My Engineering Mindset
+### 💡 Engineering Mindset
 
-To me, great engineering goes far beyond writing lines of code—it starts with **understanding the real problem**, breaking it down through **clear logical thinking**, and **iterating with discipline until the solution holds up**.
+Great engineering starts with understanding the problem, thinking logically, and delivering clean solutions that scale.
 
-> **Kenil’s Philosophy:** *Learn with curiosity. Build with purpose. Improve with consistency.* 🚀
+> *"Learn with curiosity. Build with purpose. Improve with consistency."* 🚀
 
 <br />
 
