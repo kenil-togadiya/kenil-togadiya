@@ -1,4 +1,3 @@
-
 <!-- =========================================================
      1. HERO BANNER (Purple-Cyan Egg Blob Style)
      ========================================================= -->
@@ -51,26 +50,26 @@
 <br />
 
 <!-- =========================================================
-     5. ABOUT ME / WHO AM I? (Your Exact Content + Photo Layout)
+     5. ABOUT ME / WHO AM I? (Centered Heading + Original Voice)
      ========================================================= -->
-## 👨‍💻 Who Am I?
+<h2 align="center">👨‍💻 Who Am I?</h2>
 
-<img align="right" width="380" src="./assets/developer.jpg" alt="Kenil Togadiya coding setup" />
+<img align="right" width="380" src="./assets/developer.jpg" alt="Kenil Togadiya working at dual-monitor setup" />
 
-Hello! I’m **Kenil Togadiya**, an aspiring **Software Engineer** passionate about technology, software development, and problem-solving.
+I’m **Kenil Togadiya**, an aspiring **Software Engineer** driven by curiosity, clean logic, and building solutions that matter.
 
-I enjoy exploring how software works, solving challenging problems, and transforming ideas into practical solutions.
+Rather than stopping at syntax, I dig into **how software works under the hood**—taking tough technical challenges and shaping them into practical, reliable applications.
 
-- 🚀 Developing practical projects to gain hands-on experience and solve real-world problems.
-- 🤝 Interested in collaboration, open-source contributions, and learning from the developer community.
+- 🚀 **Hands-On Builder:** Designing and shipping practical projects that solve real-world problems—not just textbook exercises.
+- 🤝 **Community-Minded:** Always looking to collaborate with fellow developers, contribute to open source, and sharpen my craft through shared engineering knowledge.
 
 <br clear="both" />
 
 ### 💡 My Engineering Mindset
 
-I believe that great engineering is not just about writing code; it’s about understanding problems, thinking logically, and continuously improving.
+To me, great engineering goes far beyond writing lines of code—it starts with **understanding the real problem**, breaking it down through **clear logical thinking**, and **iterating with discipline until the solution holds up**.
 
-> **My Philosophy :** *Learn with curiosity. Build with purpose. Improve with consistency.* 🚀
+> **Kenil’s Philosophy:** *Learn with curiosity. Build with purpose. Improve with consistency.* 🚀
 
 <br />
 
