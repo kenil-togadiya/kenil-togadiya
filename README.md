@@ -3,7 +3,7 @@
      ========================================================= -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=egg&color=0:0B151E,50:1C3847,100:0E1D27&height=260&section=header&text=Kenil%20Togadiya&fontSize=48&fontColor=ffffff&fontAlignY=44&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Open-Source%20Enthusiast&descSize=16&descAlignY=66&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=egg&color=0:0B151E,50:1C3847,100:0E1D27&height=260&section=header&text=KENIL%20TOGADIYA&fontSize=48&fontColor=ffffff&fontAlignY=44&desc=Aspiring%20Software%20Engineer%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Open-Source%20Enthusiast&descSize=16&descAlignY=66&animation=fadeIn"
     alt="Kenil Togadiya Banner"
   />
 </p>
