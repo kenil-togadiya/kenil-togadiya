@@ -51,10 +51,9 @@
 
 
 <h2 align="center">💻 About Me 💻</h2>
-
 <table>
-  <tr>
-    <td width="60%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
 ### 👨‍💻 Profile Card
 
@@ -65,16 +64,80 @@ location: Rajkot, Gujarat, India 🇮🇳
 
 primary_focus:
   - Software Development
-  - Problem Solving & Logic
-  - Practical Real-World Projects
+  - Cyber Security
+  - Problem Solving
+  - Real-World Projects
 
-mindset:
-  - Understand Problems Deeply
-  - Clean & Scalable Solutions
-  - Open-Source Collaboration
-  - Continuous Improvement
+interests:
+  - Programming (C, Java, Python, JavaScript)
+  - Web Development
+  - New Tools & Frameworks
+  - Building Useful Software
 
-philosophy: >
-  Learn with curiosity.
-  Build with purpose.
-  Improve with consistency.
+philosophy:
+  Learn continuously.
+  Build consistently.
+  Improve every day.
+```
+
+</td>
+<td width="90%" valign="top">
+
+### 🚀 What I Do
+
+- 🧩 **Problem Solving:** Solve real-world problems.
+- 💻 **Programming:** Practice C, Java, Python, and more.
+- ⚡ **Quick Learning:** Explore new Technology, tools and frameworks.
+- 🌐 **Web Development:** Build responsive, user-friendly websites.
+- 🛠️ **Software Development:** Create useful and efficient applications.
+- 📚 **Daily Practice:** Coding, learn, and improve every day.
+
+</td>
+</tr>
+</table>
+<br>
+<br>
+
+<h2 align="center">🚀 Tech Stack 🚀</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="40%"><b>💻 Languages</b></td>
+    <td align="center" width="800px">
+      <img src="https://skillicons.dev/icons?i=c,java,python,javascript,html,css&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🌐 Web Development</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>📊 Data & Libraries</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Databases & Backend</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🛠️ Tools & Platforms</b></td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>🧠 Core Knowledge</b></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/DSA-8B5CF6?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/DBMS-6366F1?style=for-the-badge" />
+      <img src="https://img.shields.io/badge/OOP-4F46E5?style=for-the-badge" />
+    </td>
+  </tr>
+</table>
