@@ -141,3 +141,49 @@ philosophy:
     </td>
   </tr>
 </table>
+
+
+
+
+
+
+
+<!-- =========================================================
+     8. GITHUB ANALYTICS (Matches Your Screenshot 1:1)
+     ========================================================= -->
+
+<br>
+<br>
+<h2 align="center">📊 GitHub Analytics 📊</h2>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=kenil-togadiya&show_icons=true&rank_icon=percentile&hide_border=true&bg_color=00000000&title_color=818CF8&icon_color=06B6D4&text_color=E2E8F0&ring_color=818CF8"
+    alt="Kenil Togadiya's GitHub Stats"
+  />
+</p>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=kenil-togadiya&hide_border=true&background=00000000&ring=8B5CF6&fire=06B6D4&currStreakLabel=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E2E8F0&dates=06B6D4&stroke=64748B"
+    alt="Kenil Togadiya's GitHub Streak"
+  />
+</p>
+<p align="center">
+  <img
+    height="185"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=kenil-togadiya&layout=compact&hide_border=true&bg_color=00000000&title_color=818CF8&text_color=E2E8F0"
+    alt="Most Used Languages"
+  />
+  &nbsp;
+  <img
+    height="185"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kenil-togadiya&theme=tokyonight&utcOffset=5.5"
+    alt="Commits (UTC +5.50)"
+  />
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B151E,50:1C3847,100:0E1D27&height=110&section=footer" alt="Footer" />
+</p>
+
+
+
