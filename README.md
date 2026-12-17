@@ -18,9 +18,6 @@
   />
 </p>
 
-<p align="center">
-  👋 &nbsp;<b>Hi there, welcome to my corner of GitHub!</b>&nbsp; ✨
-</p>
 
 <br />
 
