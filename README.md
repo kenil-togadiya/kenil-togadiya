@@ -95,6 +95,56 @@ philosophy:
 <br>
 <br>
 
+
+
+
+
+
+
+
+
+
+<h2 align="center">⚙️ Backend Development</h2>
+
+
+<p align="center">
+  <b>🚀 Exploring backend technologies and Learning how to build scalable server-side applications.</b>
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="50" /><br/>
+      <b>Node.js</b><br/>
+      <sub>Server-side JavaScript</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://skillicons.dev/icons?i=express" width="50" /><br/>
+      <b>Express.js</b><br/>
+      <sub>REST API Development</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://skillicons.dev/icons?i=nextjs" width="50" /><br/>
+      <b>Next.js</b><br/>
+      <sub>Full-Stack Development</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="https://skillicons.dev/icons?i=nestjs" width="50" /><br/>
+      <b>NestJS</b><br/>
+      <sub>Scalable Backend Architecture</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Building strong backend fundamentals and learning to develop scalable applications.</i>
+</p>
+
+
+
+
 <h2 align="center">🚀 Tech Stack 🚀</h2>
 
 <table align="center">
@@ -178,6 +228,15 @@ philosophy:
     alt="Commits (UTC +5.50)"
   />
 </p>
+
+<br>
+<br>
+<br>
+<br>
+<p align="center">
+  <b>🌱 Learn • 💡 Build • 🔍 Explore • 🚀 Improve</b>
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B151E,50:1C3847,100:0E1D27&height=110&section=footer" alt="Footer" />
 </p>
